@@ -1,49 +1,17 @@
 {
-  "generated_at": "2026-12-02T01:59:33.855778Z",
+  "generated_at": "2026-12-03T06:55:03.031443Z",
   "predictions": [
     {
-      "competition": "La Liga",
-      "date": "2026-12-02T18:00:00Z",
-      "home_team": "Real Sociedad de F\u00fatbol",
-      "away_team": "Real Madrid CF",
-      "home_crest": "https://crests.football-data.org/92.png",
-      "away_crest": "https://crests.football-data.org/86.png",
-      "result_probs": {
-        "home_pct": 35.2,
-        "draw_pct": 19.0,
-        "away_pct": 45.8
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Draw or Real Madrid CF",
-          "confidence": 64.8,
-          "edge": 9.8
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 69.9,
-          "expected_goals": 3.61,
-          "edge": 19.9
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 68.5,
-          "edge": 18.5
-        }
-      },
-      "best_market": "over_under"
-    },
-    {
       "competition": "Premier League",
-      "date": "2026-12-02T19:30:00Z",
-      "home_team": "Liverpool FC",
-      "away_team": "Sunderland AFC",
-      "home_crest": "https://crests.football-data.org/64.png",
-      "away_crest": "https://crests.football-data.org/71.png",
+      "date": "2026-12-03T20:00:00Z",
+      "home_team": "Tottenham Hotspur FC",
+      "away_team": "Fulham FC",
+      "home_crest": "https://crests.football-data.org/73.png",
+      "away_crest": "https://crests.football-data.org/63.png",
       "result_probs": {
-        "home_pct": 57.8,
+        "home_pct": 56.8,
         "draw_pct": 18.0,
-        "away_pct": 24.2
+        "away_pct": 25.2
       },
       "markets": {
         "double_chance": {
@@ -52,175 +20,15 @@
           "edge": 9.0
         },
         "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 51.3,
-          "expected_goals": 2.73,
-          "edge": 1.3
+          "pick": "Under 2.5 Goals",
+          "confidence": 60.4,
+          "expected_goals": 2.27,
+          "edge": 10.4
         },
         "btts": {
           "pick": "Both Teams to Score: No",
-          "confidence": 50.3,
-          "edge": 0.3
-        }
-      },
-      "best_market": "double_chance"
-    },
-    {
-      "competition": "Premier League",
-      "date": "2026-12-02T19:30:00Z",
-      "home_team": "Hull City AFC",
-      "away_team": "Nottingham Forest FC",
-      "home_crest": "https://crests.football-data.org/322.png",
-      "away_crest": "https://crests.football-data.org/351.png",
-      "result_probs": {
-        "home_pct": 49.6,
-        "draw_pct": 18.0,
-        "away_pct": 32.4
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Either Team to Win",
-          "confidence": 82.0,
-          "edge": 9.0
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 57.5,
-          "expected_goals": 2.99,
-          "edge": 7.5
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 59.5,
-          "edge": 9.5
-        }
-      },
-      "best_market": "btts"
-    },
-    {
-      "competition": "Premier League",
-      "date": "2026-12-02T19:30:00Z",
-      "home_team": "Chelsea FC",
-      "away_team": "Crystal Palace FC",
-      "home_crest": "https://crests.football-data.org/61.png",
-      "away_crest": "https://crests.football-data.org/354.png",
-      "result_probs": {
-        "home_pct": 60.3,
-        "draw_pct": 18.0,
-        "away_pct": 21.7
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Either Team to Win",
-          "confidence": 82.0,
-          "edge": 9.0
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 63.8,
-          "expected_goals": 3.29,
-          "edge": 13.8
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 64.4,
-          "edge": 14.4
-        }
-      },
-      "best_market": "btts"
-    },
-    {
-      "competition": "Premier League",
-      "date": "2026-12-02T19:30:00Z",
-      "home_team": "Manchester City FC",
-      "away_team": "Leeds United FC",
-      "home_crest": "https://crests.football-data.org/65.png",
-      "away_crest": "https://crests.football-data.org/341.png",
-      "result_probs": {
-        "home_pct": 34.6,
-        "draw_pct": 27.4,
-        "away_pct": 38.0
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Draw or Leeds United FC",
-          "confidence": 65.4,
-          "edge": 10.4
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 58.4,
-          "expected_goals": 3.03,
-          "edge": 8.4
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 60.5,
-          "edge": 10.5
-        }
-      },
-      "best_market": "btts"
-    },
-    {
-      "competition": "Premier League",
-      "date": "2026-12-02T20:15:00Z",
-      "home_team": "Aston Villa FC",
-      "away_team": "Everton FC",
-      "home_crest": "https://crests.football-data.org/58.png",
-      "away_crest": "https://crests.football-data.org/62.png",
-      "result_probs": {
-        "home_pct": 35.0,
-        "draw_pct": 24.0,
-        "away_pct": 41.0
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Draw or Everton FC",
-          "confidence": 65.0,
-          "edge": 10.0
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 57.2,
-          "expected_goals": 2.98,
-          "edge": 7.2
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 60.0,
-          "edge": 10.0
-        }
-      },
-      "best_market": "double_chance"
-    },
-    {
-      "competition": "La Liga",
-      "date": "2026-12-02T20:30:00Z",
-      "home_team": "FC Barcelona",
-      "away_team": "Club Atl\u00e9tico de Madrid",
-      "home_crest": "https://crests.football-data.org/81.png",
-      "away_crest": "https://crests.football-data.org/78.png",
-      "result_probs": {
-        "home_pct": 55.3,
-        "draw_pct": 18.0,
-        "away_pct": 26.7
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Either Team to Win",
-          "confidence": 82.0,
-          "edge": 9.0
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 69.8,
-          "expected_goals": 3.6,
-          "edge": 19.8
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 66.8,
-          "edge": 16.8
+          "confidence": 57.0,
+          "edge": 7.0
         }
       },
       "best_market": "over_under"
@@ -448,6 +256,38 @@
         }
       },
       "best_market": "double_chance"
+    },
+    {
+      "competition": "Premier League",
+      "date": "2026-12-05T12:30:00Z",
+      "home_team": "Chelsea FC",
+      "away_team": "Liverpool FC",
+      "home_crest": "https://crests.football-data.org/61.png",
+      "away_crest": "https://crests.football-data.org/64.png",
+      "result_probs": {
+        "home_pct": 34.2,
+        "draw_pct": 18.0,
+        "away_pct": 47.8
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Draw or Liverpool FC",
+          "confidence": 65.8,
+          "edge": 10.8
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 61.2,
+          "expected_goals": 3.16,
+          "edge": 11.2
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 60.3,
+          "edge": 10.3
+        }
+      },
+      "best_market": "over_under"
     },
     {
       "competition": "Championship",
@@ -770,6 +610,102 @@
       "best_market": "double_chance"
     },
     {
+      "competition": "Premier League",
+      "date": "2026-12-05T15:00:00Z",
+      "home_team": "Manchester United FC",
+      "away_team": "Coventry City FC",
+      "home_crest": "https://crests.football-data.org/66.png",
+      "away_crest": "https://crests.football-data.org/1076.png",
+      "result_probs": {
+        "home_pct": 27.4,
+        "draw_pct": 18.0,
+        "away_pct": 54.6
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Draw or Coventry City FC",
+          "confidence": 72.6,
+          "edge": 17.6
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 73.6,
+          "expected_goals": 3.83,
+          "edge": 23.6
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 71.9,
+          "edge": 21.9
+        }
+      },
+      "best_market": "over_under"
+    },
+    {
+      "competition": "Premier League",
+      "date": "2026-12-05T15:00:00Z",
+      "home_team": "Leeds United FC",
+      "away_team": "Ipswich Town FC",
+      "home_crest": "https://crests.football-data.org/341.png",
+      "away_crest": "https://crests.football-data.org/349.png",
+      "result_probs": {
+        "home_pct": 62.9,
+        "draw_pct": 18.0,
+        "away_pct": 19.1
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 56.2,
+          "expected_goals": 2.94,
+          "edge": 6.2
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 56.2,
+          "edge": 6.2
+        }
+      },
+      "best_market": "double_chance"
+    },
+    {
+      "competition": "Premier League",
+      "date": "2026-12-05T15:00:00Z",
+      "home_team": "AFC Bournemouth",
+      "away_team": "Hull City AFC",
+      "home_crest": "https://crests.football-data.org/bournemouth.png",
+      "away_crest": "https://crests.football-data.org/322.png",
+      "result_probs": {
+        "home_pct": 54.1,
+        "draw_pct": 18.0,
+        "away_pct": 27.9
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Under 2.5 Goals",
+          "confidence": 51.1,
+          "expected_goals": 2.63,
+          "edge": 1.1
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 52.3,
+          "edge": 2.3
+        }
+      },
+      "best_market": "double_chance"
+    },
+    {
       "competition": "La Liga",
       "date": "2026-12-05T15:15:00Z",
       "home_team": "Rayo Vallecano de Madrid",
@@ -925,6 +861,38 @@
           "pick": "Both Teams to Score: Yes",
           "confidence": 68.4,
           "edge": 18.4
+        }
+      },
+      "best_market": "over_under"
+    },
+    {
+      "competition": "La Liga",
+      "date": "2026-12-05T17:30:00Z",
+      "home_team": "Villarreal CF",
+      "away_team": "Real Sociedad de F\u00fatbol",
+      "home_crest": "https://crests.football-data.org/94.png",
+      "away_crest": "https://crests.football-data.org/92.png",
+      "result_probs": {
+        "home_pct": 60.1,
+        "draw_pct": 18.0,
+        "away_pct": 21.9
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 68.1,
+          "expected_goals": 3.51,
+          "edge": 18.1
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 67.5,
+          "edge": 17.5
         }
       },
       "best_market": "over_under"
@@ -1149,6 +1117,38 @@
           "pick": "Both Teams to Score: Yes",
           "confidence": 55.7,
           "edge": 5.7
+        }
+      },
+      "best_market": "double_chance"
+    },
+    {
+      "competition": "La Liga",
+      "date": "2026-12-05T20:00:00Z",
+      "home_team": "FC Barcelona",
+      "away_team": "RC Celta de Vigo",
+      "home_crest": "https://crests.football-data.org/81.png",
+      "away_crest": "https://crests.football-data.org/558.png",
+      "result_probs": {
+        "home_pct": 68.2,
+        "draw_pct": 18.0,
+        "away_pct": 13.8
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "FC Barcelona or Draw",
+          "confidence": 86.2,
+          "edge": 14.2
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 61.6,
+          "expected_goals": 3.18,
+          "edge": 11.6
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 55.2,
+          "edge": 5.2
         }
       },
       "best_market": "double_chance"
