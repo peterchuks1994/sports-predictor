@@ -1,38 +1,6 @@
 {
-  "generated_at": "2026-12-03T06:55:03.031443Z",
+  "generated_at": "2026-12-04T14:44:47.133620Z",
   "predictions": [
-    {
-      "competition": "Premier League",
-      "date": "2026-12-03T20:00:00Z",
-      "home_team": "Tottenham Hotspur FC",
-      "away_team": "Fulham FC",
-      "home_crest": "https://crests.football-data.org/73.png",
-      "away_crest": "https://crests.football-data.org/63.png",
-      "result_probs": {
-        "home_pct": 56.8,
-        "draw_pct": 18.0,
-        "away_pct": 25.2
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Either Team to Win",
-          "confidence": 82.0,
-          "edge": 9.0
-        },
-        "over_under": {
-          "pick": "Under 2.5 Goals",
-          "confidence": 60.4,
-          "expected_goals": 2.27,
-          "edge": 10.4
-        },
-        "btts": {
-          "pick": "Both Teams to Score: No",
-          "confidence": 57.0,
-          "edge": 7.0
-        }
-      },
-      "best_market": "over_under"
-    },
     {
       "competition": "Eredivisie",
       "date": "2026-12-04T19:00:00Z",
@@ -704,6 +672,38 @@
         }
       },
       "best_market": "double_chance"
+    },
+    {
+      "competition": "Premier League",
+      "date": "2026-12-05T15:00:00Z",
+      "home_team": "Aston Villa FC",
+      "away_team": "Crystal Palace FC",
+      "home_crest": "https://crests.football-data.org/58.png",
+      "away_crest": "https://crests.football-data.org/354.png",
+      "result_probs": {
+        "home_pct": 66.0,
+        "draw_pct": 18.0,
+        "away_pct": 16.0
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Aston Villa FC or Draw",
+          "confidence": 84.0,
+          "edge": 12.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 66.9,
+          "expected_goals": 3.45,
+          "edge": 16.9
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 65.4,
+          "edge": 15.4
+        }
+      },
+      "best_market": "over_under"
     },
     {
       "competition": "La Liga",
