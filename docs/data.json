@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-15T01:15:18.095124Z",
+  "generated_at": "2026-12-16T02:14:49.411569Z",
   "predictions": [
+    {
+      "competition": "Serie A",
+      "date": "2026-12-18T17:30:00Z",
+      "home_team": "Frosinone Calcio",
+      "away_team": "SS Lazio",
+      "home_crest": "https://crests.football-data.org/470.png",
+      "away_crest": "https://crests.football-data.org/110.png",
+      "result_probs": {
+        "home_pct": 34.5,
+        "draw_pct": 28.8,
+        "away_pct": 36.8
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Draw or SS Lazio",
+          "confidence": 65.5,
+          "edge": 10.5
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 70.1,
+          "expected_goals": 3.62,
+          "edge": 20.1
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 69.7,
+          "edge": 19.7
+        }
+      },
+      "best_market": "over_under"
+    },
     {
       "competition": "Eredivisie",
       "date": "2026-12-18T19:00:00Z",
@@ -32,6 +64,70 @@
         }
       },
       "best_market": "double_chance"
+    },
+    {
+      "competition": "Bundesliga",
+      "date": "2026-12-18T19:30:00Z",
+      "home_team": "FC Bayern M\u00fcnchen",
+      "away_team": "SV Werder Bremen",
+      "home_crest": "https://crests.football-data.org/5.png",
+      "away_crest": "https://crests.football-data.org/12.png",
+      "result_probs": {
+        "home_pct": 44.2,
+        "draw_pct": 20.6,
+        "away_pct": 35.2
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 79.4,
+          "edge": 6.4
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 63.4,
+          "expected_goals": 3.27,
+          "edge": 13.4
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 64.7,
+          "edge": 14.7
+        }
+      },
+      "best_market": "btts"
+    },
+    {
+      "competition": "Serie A",
+      "date": "2026-12-18T19:45:00Z",
+      "home_team": "US Lecce",
+      "away_team": "FC Internazionale Milano",
+      "home_crest": "https://crests.football-data.org/5890.png",
+      "away_crest": "https://crests.football-data.org/108.png",
+      "result_probs": {
+        "home_pct": 35.2,
+        "draw_pct": 20.3,
+        "away_pct": 44.5
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Draw or FC Internazionale Milano",
+          "confidence": 64.8,
+          "edge": 9.8
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 62.9,
+          "expected_goals": 3.24,
+          "edge": 12.9
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 63.1,
+          "edge": 13.1
+        }
+      },
+      "best_market": "btts"
     },
     {
       "competition": "Championship",
@@ -258,6 +354,166 @@
       "best_market": "btts"
     },
     {
+      "competition": "Serie A",
+      "date": "2026-12-19T14:00:00Z",
+      "home_team": "US Sassuolo Calcio",
+      "away_team": "Parma Calcio 1913",
+      "home_crest": "https://crests.football-data.org/471.png",
+      "away_crest": "https://crests.football-data.org/112.png",
+      "result_probs": {
+        "home_pct": 51.5,
+        "draw_pct": 18.0,
+        "away_pct": 30.5
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Under 2.5 Goals",
+          "confidence": 53.1,
+          "expected_goals": 2.55,
+          "edge": 3.1
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 51.1,
+          "edge": 1.1
+        }
+      },
+      "best_market": "double_chance"
+    },
+    {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00Z",
+      "home_team": "SV 07 Elversberg",
+      "away_team": "Hamburger SV",
+      "home_crest": "https://crests.football-data.org/719.png",
+      "away_crest": "https://crests.football-data.org/7.png",
+      "result_probs": {
+        "home_pct": 45.0,
+        "draw_pct": 19.8,
+        "away_pct": 35.2
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 80.2,
+          "edge": 7.2
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 68.0,
+          "expected_goals": 3.5,
+          "edge": 18.0
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 67.9,
+          "edge": 17.9
+        }
+      },
+      "best_market": "over_under"
+    },
+    {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00Z",
+      "home_team": "Bayer 04 Leverkusen",
+      "away_team": "Eintracht Frankfurt",
+      "home_crest": "https://crests.football-data.org/3.png",
+      "away_crest": "https://crests.football-data.org/19.png",
+      "result_probs": {
+        "home_pct": 55.4,
+        "draw_pct": 18.0,
+        "away_pct": 26.6
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 64.2,
+          "expected_goals": 3.31,
+          "edge": 14.2
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 62.2,
+          "edge": 12.2
+        }
+      },
+      "best_market": "over_under"
+    },
+    {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00Z",
+      "home_team": "1. FSV Mainz 05",
+      "away_team": "1. FC K\u00f6ln",
+      "home_crest": "https://crests.football-data.org/15.png",
+      "away_crest": "https://crests.football-data.org/1.png",
+      "result_probs": {
+        "home_pct": 37.3,
+        "draw_pct": 28.2,
+        "away_pct": 34.5
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Draw or 1. FC K\u00f6ln",
+          "confidence": 62.7,
+          "edge": 7.7
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 67.3,
+          "expected_goals": 3.47,
+          "edge": 17.3
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 67.0,
+          "edge": 17.0
+        }
+      },
+      "best_market": "over_under"
+    },
+    {
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00Z",
+      "home_team": "FC Augsburg",
+      "away_team": "SC Paderborn 07",
+      "home_crest": "https://crests.football-data.org/16.png",
+      "away_crest": "https://crests.football-data.org/29.png",
+      "result_probs": {
+        "home_pct": 56.7,
+        "draw_pct": 18.0,
+        "away_pct": 25.3
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 79.6,
+          "expected_goals": 4.25,
+          "edge": 29.6
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 76.8,
+          "edge": 26.8
+        }
+      },
+      "best_market": "over_under"
+    },
+    {
       "competition": "Premier League",
       "date": "2026-12-19T15:00:00Z",
       "home_team": "Leeds United FC",
@@ -418,6 +674,38 @@
       "best_market": "over_under"
     },
     {
+      "competition": "Serie A",
+      "date": "2026-12-19T17:00:00Z",
+      "home_team": "AC Milan",
+      "away_team": "Como 1907",
+      "home_crest": "https://crests.football-data.org/98.png",
+      "away_crest": "https://crests.football-data.org/7397.png",
+      "result_probs": {
+        "home_pct": 51.4,
+        "draw_pct": 18.0,
+        "away_pct": 30.6
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Under 2.5 Goals",
+          "confidence": 54.9,
+          "expected_goals": 2.48,
+          "edge": 4.9
+        },
+        "btts": {
+          "pick": "Both Teams to Score: No",
+          "confidence": 50.7,
+          "edge": 0.7
+        }
+      },
+      "best_market": "double_chance"
+    },
+    {
       "competition": "Premier League",
       "date": "2026-12-19T17:30:00Z",
       "home_team": "Liverpool FC",
@@ -544,6 +832,38 @@
         }
       },
       "best_market": "double_chance"
+    },
+    {
+      "competition": "Serie A",
+      "date": "2026-12-19T19:45:00Z",
+      "home_team": "AS Roma",
+      "away_team": "Juventus FC",
+      "home_crest": "https://crests.football-data.org/100.png",
+      "away_crest": "https://crests.football-data.org/109.png",
+      "result_probs": {
+        "home_pct": 38.0,
+        "draw_pct": 27.4,
+        "away_pct": 34.6
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Draw or Juventus FC",
+          "confidence": 62.0,
+          "edge": 7.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 58.8,
+          "expected_goals": 3.05,
+          "edge": 8.8
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 61.2,
+          "edge": 11.2
+        }
+      },
+      "best_market": "btts"
     },
     {
       "competition": "La Liga",
