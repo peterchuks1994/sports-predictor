@@ -1,70 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:49:33.649994Z",
+  "generated_at": "2026-12-23T13:31:20.389393Z",
   "predictions": [
-    {
-      "competition": "Primeira Liga",
-      "date": "2026-12-22T18:45:00Z",
-      "home_team": "Sporting Clube de Braga",
-      "away_team": "Acad\u00e9mico de Viseu FC",
-      "home_crest": "https://crests.football-data.org/5613.png",
-      "away_crest": "https://crests.football-data.org/5527.png",
-      "result_probs": {
-        "home_pct": 58.8,
-        "draw_pct": 18.0,
-        "away_pct": 23.2
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Either Team to Win",
-          "confidence": 82.0,
-          "edge": 9.0
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 57.8,
-          "expected_goals": 3.01,
-          "edge": 7.8
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 58.0,
-          "edge": 8.0
-        }
-      },
-      "best_market": "double_chance"
-    },
-    {
-      "competition": "Primeira Liga",
-      "date": "2026-12-22T20:45:00Z",
-      "home_team": "Sporting Clube de Portugal",
-      "away_team": "GD Estoril Praia",
-      "home_crest": "https://crests.football-data.org/498.png",
-      "away_crest": "https://crests.football-data.org/582.png",
-      "result_probs": {
-        "home_pct": 58.0,
-        "draw_pct": 18.0,
-        "away_pct": 24.0
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Either Team to Win",
-          "confidence": 82.0,
-          "edge": 9.0
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 59.7,
-          "expected_goals": 3.09,
-          "edge": 9.7
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 57.7,
-          "edge": 7.7
-        }
-      },
-      "best_market": "over_under"
-    },
     {
       "competition": "Premier League",
       "date": "2026-12-26T12:30:00Z",
@@ -425,26 +361,26 @@
       "home_crest": "https://crests.football-data.org/5575.png",
       "away_crest": "https://crests.football-data.org/5613.png",
       "result_probs": {
-        "home_pct": 24.5,
+        "home_pct": 25.0,
         "draw_pct": 18.0,
-        "away_pct": 57.5
+        "away_pct": 57.0
       },
       "markets": {
         "double_chance": {
           "pick": "Draw or Sporting Clube de Braga",
-          "confidence": 75.5,
-          "edge": 20.5
+          "confidence": 75.0,
+          "edge": 20.0
         },
         "over_under": {
           "pick": "Over 2.5 Goals",
-          "confidence": 59.8,
-          "expected_goals": 3.1,
-          "edge": 9.8
+          "confidence": 63.1,
+          "expected_goals": 3.25,
+          "edge": 13.1
         },
         "btts": {
           "pick": "Both Teams to Score: Yes",
-          "confidence": 60.6,
-          "edge": 10.6
+          "confidence": 63.9,
+          "edge": 13.9
         }
       },
       "best_market": "double_chance"
@@ -480,6 +416,70 @@
         }
       },
       "best_market": "double_chance"
+    },
+    {
+      "competition": "Primeira Liga",
+      "date": "2026-12-28T20:45:00Z",
+      "home_team": "FC Porto",
+      "away_team": "CD Nacional",
+      "home_crest": "https://crests.football-data.org/503.png",
+      "away_crest": "https://crests.football-data.org/5529.png",
+      "result_probs": {
+        "home_pct": 52.0,
+        "draw_pct": 18.0,
+        "away_pct": 30.0
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 62.5,
+          "expected_goals": 3.22,
+          "edge": 12.5
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 62.3,
+          "edge": 12.3
+        }
+      },
+      "best_market": "over_under"
+    },
+    {
+      "competition": "Primeira Liga",
+      "date": "2026-12-29T18:45:00Z",
+      "home_team": "Casa Pia AC",
+      "away_team": "FC Famalic\u00e3o",
+      "home_crest": "https://crests.football-data.org/6618.png",
+      "away_crest": "https://crests.football-data.org/5531.png",
+      "result_probs": {
+        "home_pct": 35.0,
+        "draw_pct": 30.8,
+        "away_pct": 34.2
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Draw or FC Famalic\u00e3o",
+          "confidence": 65.0,
+          "edge": 10.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 60.6,
+          "expected_goals": 3.13,
+          "edge": 10.6
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 62.3,
+          "edge": 12.3
+        }
+      },
+      "best_market": "btts"
     }
   ]
 }
