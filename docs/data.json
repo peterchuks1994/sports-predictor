@@ -1,38 +1,6 @@
 {
-  "generated_at": "2026-12-31T14:17:27.337813Z",
+  "generated_at": "2027-01-01T14:53:30.071085Z",
   "predictions": [
-    {
-      "competition": "Championship",
-      "date": "2027-01-01T12:30:00Z",
-      "home_team": "Millwall FC",
-      "away_team": "Wolverhampton Wanderers FC",
-      "home_crest": "https://crests.football-data.org/384.png",
-      "away_crest": "https://crests.football-data.org/76.png",
-      "result_probs": {
-        "home_pct": 53.0,
-        "draw_pct": 18.0,
-        "away_pct": 29.0
-      },
-      "markets": {
-        "double_chance": {
-          "pick": "Either Team to Win",
-          "confidence": 82.0,
-          "edge": 9.0
-        },
-        "over_under": {
-          "pick": "Over 2.5 Goals",
-          "confidence": 52.5,
-          "expected_goals": 2.78,
-          "edge": 2.5
-        },
-        "btts": {
-          "pick": "Both Teams to Score: Yes",
-          "confidence": 55.2,
-          "edge": 5.2
-        }
-      },
-      "best_market": "double_chance"
-    },
     {
       "competition": "Championship",
       "date": "2027-01-01T15:00:00Z",
@@ -160,6 +128,38 @@
         }
       },
       "best_market": "double_chance"
+    },
+    {
+      "competition": "Championship",
+      "date": "2027-01-01T15:00:00Z",
+      "home_team": "Birmingham City FC",
+      "away_team": "Portsmouth FC",
+      "home_crest": "https://crests.football-data.org/332.png",
+      "away_crest": "https://crests.football-data.org/325.png",
+      "result_probs": {
+        "home_pct": 54.0,
+        "draw_pct": 18.0,
+        "away_pct": 28.0
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 66.7,
+          "expected_goals": 3.43,
+          "edge": 16.7
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 66.6,
+          "edge": 16.6
+        }
+      },
+      "best_market": "over_under"
     },
     {
       "competition": "Premier League",
@@ -928,6 +928,70 @@
         }
       },
       "best_market": "double_chance"
+    },
+    {
+      "competition": "Eredivisie",
+      "date": "2027-01-08T19:00:00Z",
+      "home_team": "FC Twente '65",
+      "away_team": "Fortuna Sittard",
+      "home_crest": "https://crests.football-data.org/666.png",
+      "away_crest": "https://crests.football-data.org/1920.png",
+      "result_probs": {
+        "home_pct": 58.4,
+        "draw_pct": 18.0,
+        "away_pct": 23.6
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 52.6,
+          "expected_goals": 2.78,
+          "edge": 2.6
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 54.4,
+          "edge": 4.4
+        }
+      },
+      "best_market": "double_chance"
+    },
+    {
+      "competition": "Bundesliga",
+      "date": "2027-01-08T19:30:00Z",
+      "home_team": "Borussia Dortmund",
+      "away_team": "1. FSV Mainz 05",
+      "home_crest": "https://crests.football-data.org/4.png",
+      "away_crest": "https://crests.football-data.org/15.png",
+      "result_probs": {
+        "home_pct": 51.1,
+        "draw_pct": 18.0,
+        "away_pct": 30.9
+      },
+      "markets": {
+        "double_chance": {
+          "pick": "Either Team to Win",
+          "confidence": 82.0,
+          "edge": 9.0
+        },
+        "over_under": {
+          "pick": "Over 2.5 Goals",
+          "confidence": 66.7,
+          "expected_goals": 3.43,
+          "edge": 16.7
+        },
+        "btts": {
+          "pick": "Both Teams to Score: Yes",
+          "confidence": 66.6,
+          "edge": 16.6
+        }
+      },
+      "best_market": "over_under"
     }
   ]
 }
